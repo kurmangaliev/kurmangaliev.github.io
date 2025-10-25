@@ -1,0 +1,1 @@
+# kurmangaliev.github.io
